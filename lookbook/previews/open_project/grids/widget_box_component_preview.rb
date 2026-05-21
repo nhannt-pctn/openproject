@@ -33,8 +33,13 @@ module OpenProject
     # @logical_path OpenProject/Grids
     # @display min_height 300px
     class WidgetBoxComponentPreview < Lookbook::Preview
-      # Use rows for the primary repeated widget content.
+      # Use the default body for generic widget content.
       def default
+        render_with_template
+      end
+
+      # Use rows for the primary repeated widget content.
+      def with_rows
         render_with_template
       end
 
